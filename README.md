@@ -72,7 +72,7 @@ Because VoidEngine is a compiled native C-ABI Rust library (`votv_network_boost.
 
 * **100% Offline Execution:** VoidEngine contains **zero networking code** (`WinInet`, sockets, or HTTP clients are completely absent). It never connects to the internet or transmits telemetry.
 * **Non-Destructive:** Operates strictly in RAM during runtime. Removing the mod folder instantly restores vanilla behavior with zero risk to your save files.
-* **Official VirusTotal Scan (v1.02):** [**View Official VirusTotal Report**](https://www.virustotal.com/gui/file/5c8e08a17fb881a14b5eadd719f6886c8a4ff528e900f6da89e5dff629c9f4bc?nocache=1) - **Clean** on Microsoft Defender, Kaspersky, Malwarebytes, ESET-NOD32, Bitdefender, and Avast (Note: 2-4 generic heuristic ML flags from obscure engines may appear solely due to standard Rust release stripping and offline Ed25519 signature protection).
+* **Official VirusTotal Scan (v1.03):** [**View Official VirusTotal Report**](https://www.virustotal.com/gui/file/7d1abae38773efe470fafd75f58eccc073683ce301f34c29f1735a3c320beb2e?nocache=1) - **Clean** on Microsoft Defender, Kaspersky, Malwarebytes, ESET-NOD32, Bitdefender, and Avast (Note: 2-4 generic heuristic ML flags from obscure engines may appear solely due to standard Rust release stripping and offline Ed25519 signature protection).
 
 ---
 
@@ -105,7 +105,7 @@ VoidEngine is available with **Lifetime Access** (one-time purchase, all future 
 ### Ключевые возможности (v1.02):
 * **Умная фильтрация тиков (`ProcessEvent`):** усыпляет фоновые расчёты сотен пропов и мусора за стенами, сохраняя 100% ванильную работу радара, пульта скачивания сигналов, катушек записи, серверов, трансформаторов, Керфуса и всех сюжетных событий.
 * **Встроенный оверлей на клавишу `[DELETE]`:** заморозка ИИ тараканов и живых манекенов в 1 клик, 4 мгновенных пресета графики (`[Numpad 1–4]`) и чёткий темпоральный апскейлер **TAAU** (`[Numpad 5–7]`).
-* **Полная безопасность:** работает строго офлайн в оперативной памяти, не трогает сохранения и проверен на [**VirusTotal**](https://www.virustotal.com/gui/file/5c8e08a17fb881a14b5eadd719f6886c8a4ff528e900f6da89e5dff629c9f4bc?nocache=1).
+* **Полная безопасность:** работает строго офлайн в оперативной памяти, не трогает сохранения и проверен на [**VirusTotal**](https://www.virustotal.com/gui/file/7d1abae38773efe470fafd75f58eccc073683ce301f34c29f1735a3c320beb2e?nocache=1) (v1.03).
 * **Поддержка Windows 10/11 и Linux (Steam Proton / Wine).**
 
 ---
