@@ -17,7 +17,7 @@ VoidEngine solves this directly in memory without modifying game `.pak` files or
 
 ---
 
-## Verified Community Benchmarks (v1.02)
+## Verified Community Benchmarks (v1.03)
 
 | Hardware Configuration | Mode / Save State | Vanilla FPS | VoidEngine FPS |
 | :--- | :--- | :---: | :---: |
@@ -52,7 +52,7 @@ Most free community mods are built on enthusiasm using high-level Blueprints or 
 **VoidEngine** is a standalone low-level engineering tool written in **Rust**, operating directly inside Unreal Engine 4 memory (`UObject` / `ReceiveTick` / `ProcessEvent` hooks). A small symbolic price guarantees what free hobby scripts usually cannot:
 
 * **Surgical Stability & Zero Broken Saves:** Every single game mechanic - from radar screens, CCTV cameras, and explosive physics to rare story events and Multivoid co-op - is manually reverse-engineered, whitelisted, and stress-tested so nothing corrupts your 40-hour save.
-* **Fast Day-1 Patch Maintenance:** Whenever *Voices of the Void* updates (`0.9` -> `0.10` and beyond), memory layouts and Blueprint classes shift. Paid support funds immediate upkeep and hotfixes (`v1.01`, `v1.02`, upcoming `v1.1`).
+* **Fast Day-1 Patch Maintenance:** Whenever *Voices of the Void* updates (`0.9` -> `0.10` and beyond), memory layouts and Blueprint classes shift. Paid support funds immediate upkeep and hotfixes (`v1.01`, `v1.02`, `v1.03`, upcoming `v1.1`).
 * **Direct 1-on-1 Tech Support:** If you run into a quirk on an ancient 2-core CPU, integrated Vega graphics, or a heavy co-op lobby, you get direct developer support and fixes instead of waiting months on an abandoned forum thread.
 
 ---
@@ -80,8 +80,8 @@ Because VoidEngine is a compiled native C-ABI Rust library (`votv_network_boost.
 
 VoidEngine is available with **Lifetime Access** (one-time purchase, all future updates including `v1.1` Weather & Dish Optimizer included):
 
-* **International (USD / EUR / PayPal / Cards):** [**Get on Hipolink**](https://hipolink.net/yupl0ve_meow)
-* **RU / CIS (RUB / Cards / SBP):** [**Get on Boosty**](https://boosty.to/yupl0ve)
+* **Subscribe & Auto-Key ($3 / 199 RUB - Boosty | All Cards)** [**Get on Boosty**](https://boosty.to/yupl0ve)
+* **Alternative PayPal / 1-Time Access ($3 - Hipolink)** [**Get on Hipolink**](https://hipolink.net/yupl0ve_meow)
 * **Official YouTube Showcase & Benchmarks:** [**@yupl0ve_meow**](https://www.youtube.com/@yupl0ve_meow)
 * **Official Discord Community & Support (The Velvet Room):** [**Join Discord Server**](https://discord.gg/ssCxswc3jn)
 
@@ -117,14 +117,15 @@ VoidEngine is available with **Lifetime Access** (one-time purchase, all future 
 **VoidEngine** - это низкоуровневый инженерный софт на **Rust**, работающий напрямую с памятью и таблицами Unreal Engine 4. Символическая цена (199 ₽ / $3 - дешевле бургера или чашки кофе) обеспечивает три главные вещи:
 
 * **Отполированная стабильность без поломки сохранений:** мы вручную выверяем и заносим в белые списки сотни игровых механик (радар, камеры, физику взрывов, сюжетные события и работу хоста в Multivoid), чтобы вы получали +100% честных FPS без багов и потери лута.
-* **Быстрые обновления и хотфиксы:** с каждым патчем игры внутренняя структура классов меняется. Поддержка проекта позволяет выпускать исправления (`v1.01`, `v1.02`, грядущий `v1.1`) буквально за считанные часы.
+* **Быстрые обновления и хотфиксы:** с каждым патчем игры внутренняя структура классов меняется. Поддержка проекта позволяет выпускать исправления (`v1.01`, `v1.02`, `v1.03`, грядущий `v1.1`) буквально за считанные часы.
 * **Личная техподдержка:** помощь с установкой и быстрый разбор любых редких нюансов даже на 15-летних процессорах или встроенной графике без видеокарты.
 
 ---
 
 ### Официальные ссылки:
-* **Скачать мод (РФ и СНГ):** [Boosty](https://boosty.to/yupl0ve)
-* **Зарубежные карты:** [Hipolink](https://hipolink.net/yupl0ve_meow)
+
+* **Скачать мод:** [Boosty](https://boosty.to/yupl0ve)
+* **Запасной сайт:** [Hipolink](https://hipolink.net/yupl0ve_meow)
 * **YouTube-канал с тестами:** [YouTube.com](https://www.youtube.com/@yupl0ve_meow)
 * **Discord-сервер поддержки и отзывов:** [Присоединиться к Discord-серверу](https://discord.gg/ssCxswc3jn)
 
