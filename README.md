@@ -87,6 +87,18 @@ VoidEngine is available with **Lifetime Access** (one-time purchase, all future 
 
 ---
 
+## Instant Automated Key Activation (Discord Bot)
+
+No need to wait for manual DMs anymore! **VoidEngine** features an automated Rust license bot inside our Discord server:
+
+1. **Subscribe on Boosty** ([Global Cards USD/EUR & RU/CIS](https://boosty.to/yupl0ve)) and link your Discord account in Boosty settings - our server will automatically grant you the `@Subscriber` role and unlock private VIP channels *(if you used [Hipolink / PayPal](https://hipolink.net/yupl0ve_meow), drop your receipt in DM)*.
+2. Launch the game once with VoidEngine installed to generate `my_hwid.txt` inside `...\VotV\Binaries\Win64\`.
+3. Join **[Our Discord Server](https://discord.gg/ssCxswc3jn)**, open `#get-key`, type **`/key <your_16_char_HWID>`**, and download your ready-to-use `license.key` file in 1 second!
+
+> **Permanent Access Guarantee:** Your downloaded VoidEngine build works on your PC forever without expiration timers. When future updates release, active subscribers simply run `/key` again to grab a refreshed key!
+
+---
+
 ## 🇷🇺 Описание (VoidEngine для Voices of the Void)
 
 **VoidEngine** - низкоуровневый нативный оптимизатор процессора на языке **Rust** для игры **Voices of the Void** (поддерживает версии `0.9+ / 0.10+` и мультиплеерный кооп-мод **Multivoid**).
