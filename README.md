@@ -76,6 +76,12 @@ Because VoidEngine is a compiled native C-ABI Rust library (`votv_network_boost.
 
 ---
 
+## Video Setup & Instant `/key` Bot Demo
+[![VoidEngine v1.03 Setup Guide](./guide_thumb.png)](https://www.youtube.com/watch?v=5vOgwfbGDOU)
+> Click the preview above to watch the full 5-minute installation, Discord `/key` activation, and 2x+ FPS test!
+
+---
+
 ## Get VoidEngine & Official Links
 
 VoidEngine is available with **Lifetime Access** (one-time purchase, all future updates including `v1.1` Weather & Dish Optimizer included):
