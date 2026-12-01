@@ -202,6 +202,97 @@
       </div>
     </a>
     
+    <h2 data-lang="en">Who Needs VoidEngine? (Frametime &amp; Bottleneck Guide)</h2>
+    <h2 data-lang="ru">Кому реально поможет VoidEngine? (Отклик в мс и упоры железа)</h2>
+    <div class="demo-box" style="margin-bottom: 44px;">
+      <p data-lang="en" style="color:var(--muted); font-size:0.93rem; margin-bottom:16px;">
+        In Voices of the Void, even 60-90 FPS feels sluggish (<strong style="color:#ff5e5e;">11.1–16.7 ms</strong> per frame) because Unreal Engine 4 chokes on a single CPU thread. Unlike FrameGen (which adds extra input delay), VoidEngine cuts <strong>real native frametime</strong> in half:
+      </p>
+      <p data-lang="ru" style="color:var(--muted); font-size:0.93rem; margin-bottom:16px;">
+        В Voices of the Void даже 60-90 FPS ощущаются «киселем» (<strong style="color:#ff5e5e;">11.1–16.7 мс</strong> на кадр), потому что UE4 душит один поток процессора. В отличие от генераторов кадров (добавляющих задержку мыши), VoidEngine режет <strong>реальное время кадра</strong> вдвое:
+      </p>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; font-size:0.9rem; text-align:left;">
+          <thead>
+            <tr style="border-bottom:1px solid var(--border); color:var(--accent); font-size:0.8rem; letter-spacing:0.04em; text-transform:uppercase;">
+              <th style="padding:10px 12px 10px 0;">
+                <span data-lang="en">Your Situation</span>
+                <span data-lang="ru">Ваша ситуация</span>
+              </th>
+              <th style="padding:10px 12px;">
+                <span data-lang="en">Vanilla VotV</span>
+                <span data-lang="ru">Ванилла VotV</span>
+              </th>
+              <th style="padding:10px 12px;">
+                <span data-lang="en">With VoidEngine</span>
+                <span data-lang="ru">С VoidEngine</span>
+              </th>
+              <th style="padding:10px 0 10px 12px; text-align:right;">
+                <span data-lang="en">Verdict</span>
+                <span data-lang="ru">Эффект</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
+              <td style="padding:14px 12px 14px 0;">
+                <strong data-lang="en">Mid-Range PC (CPU Bottleneck, GPU &lt; 80%)</strong>
+                <strong data-lang="ru">Средний ПК (Упор в процессор, GPU &lt; 80%)</strong>
+              </td>
+              <td style="padding:14px 12px; color:#ff6b6b; white-space:nowrap;">60–90 FPS<br><span style="font-size:0.8rem; opacity:0.85;">(16.7-11.1 ms)</span></td>
+              <td style="padding:14px 12px; color:var(--accent); font-weight:700; white-space:nowrap;">120-180+ FPS<br><span style="font-size:0.8rem; font-weight:500; opacity:0.9;">(8.3-5.5 ms)</span></td>
+              <td style="padding:14px 0 14px 12px; text-align:right; white-space:nowrap;">
+                <span class="card-tag" data-lang="en">MAX NATIVE BOOST</span>
+                <span class="card-tag" data-lang="ru">БУСТ 2X НАТИВ</span>
+              </td>
+            </tr>
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
+              <td style="padding:14px 12px 14px 0;">
+                <strong data-lang="en">144Hz-240Hz+ Gaming Monitor &amp; Cluttered Base</strong>
+                <strong data-lang="ru">Монитор 144-240+ Гц и застроенная база (30+ день)</strong>
+              </td>
+              <td style="padding:14px 12px; color:#ff6b6b; white-space:nowrap;">95–130 FPS<br><span style="font-size:0.8rem; opacity:0.85;">(10.5-7.7 ms)</span></td>
+              <td style="padding:14px 12px; color:var(--accent); font-weight:700; white-space:nowrap;">220-300+ FPS<br><span style="font-size:0.8rem; font-weight:500; opacity:0.9;">(4.5-3.3 ms)</span></td>
+              <td style="padding:14px 0 14px 12px; text-align:right; white-space:nowrap;">
+                <span class="card-tag" data-lang="en">ZERO INPUT JELLY</span>
+                <span data-lang="ru">ОСТРЫЙ ОТКЛИК</span>
+              </td>
+            </tr>
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
+              <td style="padding:14px 12px 14px 0;">
+                <strong data-lang="en">Budget Laptop / iGPU (Vega, UHD, GTX)</strong>
+                <strong data-lang="ru">Слабый ноутбук / встройка (Vega, UHD, старые GTX)</strong>
+              </td>
+              <td style="padding:14px 12px; color:#ff6b6b; white-space:nowrap;">14–30 FPS<br><span style="font-size:0.8rem; opacity:0.85;">(71-33 ms)</span></td>
+              <td style="padding:14px 12px; color:var(--accent); font-weight:700; white-space:nowrap;">30-65 FPS<br><span style="font-size:0.8rem; font-weight:500; opacity:0.9;">(33-15 ms)</span></td>
+              <td style="padding:14px 0 14px 12px; text-align:right; white-space:nowrap;">
+                <span class="card-tag" data-lang="en">FINALLY PLAYABLE</span>
+                <span class="card-tag" data-lang="ru">МОЖНО ИГРАТЬ</span>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:14px 12px 14px 0;">
+                <strong data-lang="en">Hard 99% GPU Limit (4K Ultra in Empty Forest)</strong>
+                <strong data-lang="ru">Жёсткий упор 99% в видеокарту (4K Ultra в пустом лесу)</strong>
+              </td>
+              <td style="padding:14px 12px; color:var(--muted); white-space:nowrap;">
+                <span data-lang="en">GPU Choked (99%)</span>
+                <span data-lang="ru">Упор в GPU (99%)</span>
+              </td>
+              <td style="padding:14px 12px; color:#ffd166;">
+                <span data-lang="en">Low at 100% scale ➔ <strong>+60–100% via TAAU &amp; Graphics Presets</strong></span>
+                <span data-lang="ru">Малый на 100% рендере ➔ <strong>+60–100% через TAAU и пресеты графики</strong></span>
+              </td>
+              <td style="padding:14px 0 14px 12px; text-align:right; white-space:nowrap;">
+                <span class="card-tag" style="border-color:#ffd166; color:#ffd166;" data-lang="en">USE TAAU PRESET</span>
+                <span class="card-tag" style="border-color:#ffd166; color:#ffd166;" data-lang="ru">ЛЕЧИТСЯ TAAU</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
     <h2 data-lang="en">Verified Hardware Benchmarks</h2>
     <h2 data-lang="ru">Реальные замеры на разном железе</h2>
     <div class="table-wrap">
