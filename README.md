@@ -1,4 +1,4 @@
-# VoidEngine - Native Rust CPU Optimizer for Voices of the Void
+# VoidEngine ([Website](https://yupl0ve.github.io/VoidEngine-VotV/)) - Native Rust CPU Optimizer for Voices of the Void
 
 **VoidEngine** is a low-level runtime CPU & memory-level optimizer built in **Rust** specifically for **Voices of the Void** (including **Multivoid** multiplayer co-op). 
 
@@ -117,7 +117,7 @@ No need to wait for manual DMs anymore! **VoidEngine** features an automated Rus
 
 ---
 
-## 🇷🇺 Описание (VoidEngine для Voices of the Void)
+## 🇷🇺 Описание (VoidEngine ([Сайт](https://yupl0ve.github.io/VoidEngine-VotV/)) для Voices of the Void)
 
 **VoidEngine** - низкоуровневый нативный оптимизатор процессора на языке **Rust** для игры **Voices of the Void** (поддерживает версии `0.9+ / 0.10+` и мультиплеерный кооп-мод **Multivoid**).
 
